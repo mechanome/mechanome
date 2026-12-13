@@ -7,8 +7,11 @@ TODO: use with gpui shell for mechanome simulation software https://github.com/o
 TODO: use for reservoir physics math https://github.com/google/anneal
 CONSIDER: `Resanome` rename... hmm, mechanome is established term, do I really want to invent a new name? better decide soon...
 TODO: adopt xml format for https://mujoco.readthedocs.io/en/stable/overview.html -like model format for computational reservoirs
-TODO: 
+TODO: read this: https://arxiv.org/abs/1102.1889 and this https://arxiv.org/abs/2205.08373 and check this out https://stately.ai and this too https://www.keymaerax.org/
+^ quote from *this*:  "Scientists have a pressing need to organize their experiments, their data, their results, and their conclusions into a framework such that this work is reusable, transferable, and comparable with the work of other scientists. In this paper, we will discuss the “ontology log” or olog as a possibility for such a framework."
  -->
+
+
 <!-- 
 TODO: architect the mechanome model definition syntax (next comment)
 https://mujoco.readthedocs.io/en/stable/overview.html
